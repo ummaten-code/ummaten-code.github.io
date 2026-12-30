@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>अनाखर ऑनलाइन प्रकाशन</title>
+<style>
+    * { box-sizing: border-box; }
+  body { margin:0; font-family: Georgia, serif; background:#fdf6e3; color:#3b2f2f; overflow-x:hidden; }
+  header { text-align:center; padding:40px 20px 10px; position:relative; }
+  header h1 { margin:0; font-size:42px; color:#7b2d26; }
+  header p { font-size:19px; margin:8px 0 0; }
+  .sun { position:absolute; top:2px; right:28px; width:105px; height:105px; }
+  .wrap { max-width:1100px; margin:0 auto; padding:20px 20px 60px; position:relative; z-index:2; }
+  h2 { color:#7b2d26; border-bottom:2px solid #d9a441; padding-bottom:6px; margin-top:40px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:22px; }
+  .card { background:rgba(255,255,255,.94); border:1px solid #e5d5b0; border-radius:10px; padding:14px; text-align:center; box-shadow:0 2px 6px rgba(0,0,0,.08); }
+  .card img { width:100%; height:290px; object-fit:cover; border-radius:6px; background:#eee; }
+  .card h3 { font-size:18px; margin:12px 0 12px; }
+  .btn { display:inline-block; background:#7b2d26; color:#fff; text-decoration:none; padding:9px 20px; border-radius:20px; }
+  .btn:hover { background:#9c3a30; }
+  footer { text-align:center; padding:25px; color:#6b5b4f; }
+  .step { position:fixed; width:38px; height:54px; opacity:.42; z-index:1; pointer-events:none; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="foot" viewBox="0 0 100 140">
+    <g fill="#8b5a2b">
+      <ellipse cx="50" cy="92" rx="27" ry="44"/>
+      <ellipse cx="22" cy="38" rx="11" ry="14"/>
+      <ellipse cx="42" cy="28" rx="10" ry="13"/>
+      <ellipse cx="60" cy="27" rx="9" ry="12"/>
+      <ellipse cx="76" cy="31" rx="8" ry="11"/>
+      <ellipse cx="88" cy="40" rx="7" ry="9"/>
+    </g>
+  </symbol>
+</svg>
+
+<svg class="step" style="left:1%;  bottom:3%;  transform:rotate(48deg)"><use href="#foot"/></svg>
+<svg class="step" style="left:9%;  bottom:14%; transform:rotate(48deg) scaleX(-1)"><use href="#foot"/></svg>
+<svg class="step" style="left:18%; bottom:25%; transform:rotate(48deg)"><use href="#foot"/></svg>
+<svg class="step" style="left:27%; bottom:36%; transform:rotate(48deg) scaleX(-1)"><use href="#foot"/></svg>
+<svg class="step" style="left:37%; bottom:47%; transform:rotate(48deg)"><use href="#foot"/></svg>
+<svg class="step" style="left:47%; bottom:64%; transform:rotate(48deg) scaleX(-1)"><use href="#foot"/></svg>
+<svg class="step" style="left:57%; bottom:69%; transform:rotate(48deg)"><use href="#foot"/></svg>
+<svg class="step" style="left:67%; bottom:80%; transform:rotate(48deg) scaleX(-1)"><use href="#foot"/></svg>
+<svg class="step" style="left:76%; bottom:89%; transform:rotate(48deg)"><use href="#foot"/></svg>
+
+<header>
+  <svg class="sun" viewBox="0 0 100 100">
+    <g stroke="#f2a007" stroke-width="5" stroke-linecap="round">
+      <line x1="50" y1="2" x2="50" y2="16"/>
+      <line x1="50" y1="84" x2="50" y2="98"/>
+      <line x1="2" y1="50" x2="16" y2="50"/>
+      <line x1="84" y1="50" x2="98" y2="50"/>
+      <line x1="16" y1="16" x2="26" y2="26"/>
+      <line x1="74" y1="74" x2="84" y2="84"/>
+      <line x1="84" y1="16" x2="74" y2="26"/>
+      <line x1="26" y1="74" x2="16" y2="84"/>
+    </g>
+    <circle cx="50" cy="50" r="24" fill="#ffcf3f" stroke="#f2a007" stroke-width="3"/>
+  </svg>
+  <h1>अनाखर ऑनलाइन प्रकाशन</h1>
+  <p>जगदलपुर, छत्तीसगढ़</p>
+</header>
+
+<div class="wrap">
+  <h2>हमारी पुस्तकें</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://drive.google.com/thumbnail?id=1kAeG4Vj5-GK9tXP8hs55RfNlHtJ7Rjiy&sz=w800" alt="...और यूं तारे बने">
+      <h3>...और यूं तारे बने</h3>
+      <a class="btn" href="https://drive.google.com/file/d/1qI8oBCNyyrcu8BrFk8HkXvalcOSltMdm/view" target="_blank">पढ़ें</a>
+    </div>
+
+    <div class="card">
+      <img src="https://drive.google.com/thumbnail?id=1HVw-Vv3BVNtabL6MwP8Ko3UJeAAkibyd&sz=w800" alt="किन्नर मिथ एवं यथार्थ">
+      <h3>किन्नर मिथ एवं यथार्थ</h3>
+      <a class="btn" href="https://drive.google.com/file/d/1ahZdsQB4fep5CPd1M4S6rJneWwd0w-9O/view" target="_blank">पढ़ें</a>
+    </div>
+
+    <div class="card">
+      <img src="https://drive.google.com/thumbnail?id=1zpYTX7rCzNjyFgslT_CVlhXubVrcgsqe&sz=w800" alt="मैं मुझमें अकेला नहीं हूं">
+      <h3>मैं मुझमें अकेला नहीं हूं</h3>
+      <a class="btn" href="https://drive.google.com/file/d/1zpYTX7rCzNjyFgslT_CVlhXubVrcgsqe/view" target="_blank">पढ़ें</a>
+    </div>
+
+    <div class="card">
+      <img src="https://drive.google.com/thumbnail?id=1VgeHyGLUK-GsLqBqu3jvqex6phmNjAU0&sz=w800" alt="जोगी को जोग मुझे प्रेम लिखो">
+      <h3>जोगी को जोग मुझे प्रेम लिखो</h3>
+      <a class="btn" href="https://drive.google.com/file/d/10aoJMNjRfsaqq0cDXIvL3vtfUagMs1vk/view" target="_blank">पढ़ें</a>
+    </div>
+
+  </div>
+</div>
+
+<footer>© अनाखर ऑनलाइन प्रकाशन, जगदलपुर</footer>
+</body>
+</html>
+
+  
